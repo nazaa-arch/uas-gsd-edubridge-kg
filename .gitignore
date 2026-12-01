@@ -1,0 +1,23 @@
+# --- berkas pihak ketiga & besar: disimpan di Google Drive, bukan di GitHub ---
+data/raw/**/*.pdf
+data/raw/**/*.zip
+data/raw/kurikulum/web/*.html
+data/raw/kurikulum/wave1/*.html
+
+# --- python / jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- rahasia & lokal ---
+.env
+*.token
+*secret*
+*.log
+nohup.out
+.claude/
+
+# --- konfigurasi alat lokal ---
+.impeccable/
