@@ -11,7 +11,7 @@ n0 = len(df)
 
 # urutan penting: yang lebih spesifik di atas
 RULES = [("MLE", r"machine learning|\bml\b|mlops|deep learning"),
-         ("AIE", r"\bai\b|artificial intelligence|\bllm\b|gen ?ai|generative|nlp|computer vision|prompt"),
+         ("MLE", r"\bai\b|artificial intelligence|\bllm\b|gen ?ai|generative|nlp|computer vision|prompt"),  # keputusan proposal: AI Engineer digabung ke MLE (5 klaster: DS, DA, DE, MLE, BI)
          ("DE",  r"data engineer|data platform|etl|big data|analytics engineer|data architect|data pipeline|database engineer"),
          ("DS",  r"data scien|data science|data mining|statistician|quantitative"),
          ("BI",  r"business intelligence|\bbi\b|power ?bi|tableau|data visuali|reporting analyst|dashboard"),

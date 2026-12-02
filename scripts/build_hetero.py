@@ -1,6 +1,6 @@
 """Bangun objek PyG HeteroData dari 7 CSV (sesuai desain proposal) + statistik validasi graf.
 Keluaran: data/graph/hetero_graph.pt, data/graph/graph_stats.json
-Fitur: Program_Studi = embedding ID (dilatih, tanpa x) | Mata_Kuliah 388 | Job_Role 394 | Skill 390 (SBERT multilingual 384-d + fitur tabular)
+Fitur: Program_Studi = embedding ID (dilatih, tanpa x) | Mata_Kuliah 388 | Job_Role 393 | Skill 390 (SBERT multilingual 384-d + fitur tabular)
 Parameter co_occurs_with: MIN_COUNT dan PMI_MIN di bawah."""
 import json, math, sys
 from collections import Counter
@@ -29,7 +29,7 @@ Xc_t, Xj_t, Xs_t = emb(crs_text), emb(job_text), emb(sk.skill_name)
 def onehot(series, cats): return torch.tensor([[1.0 if v == c else 0.0 for c in cats] for v in series], dtype=torch.float)
 def norm_imputed(s, lo, hi):  # nilai hilang diimputasi median, lalu skala ke 0-1
     s = pd.to_numeric(s, errors="coerce"); return torch.tensor(((s.fillna(s.median()) - lo) / (hi - lo)).clip(0, 1).values, dtype=torch.float).unsqueeze(1)
-CATS_C, CATS_R = ["Wajib", "Pilihan"], ["DS", "DA", "DE", "MLE", "AIE", "BI"]; CATS_S, CATS_K = ["Intern", "Junior", "Mid", "Senior"], ["Programming", "ML/AI", "Data Eng", "Stats/Math", "BI/Viz", "MLOps/Cloud"]
+CATS_C, CATS_R = ["Wajib", "Pilihan"], ["DS", "DA", "DE", "MLE", "BI"]; CATS_S, CATS_K = ["Intern", "Junior", "Mid", "Senior"], ["Programming", "ML/AI", "Data Eng", "Stats/Math", "BI/Viz", "MLOps/Cloud"]
 Xc = torch.cat([Xc_t, norm_imputed(crs.semester, 1, 8), norm_imputed(crs.sks, 0, 6), onehot(crs.category, CATS_C)], 1)
 Xj = torch.cat([Xj_t, onehot(job.role_cluster, CATS_R), onehot(job.seniority_level, CATS_S)], 1)
 Xs = torch.cat([Xs_t, onehot(sk.skill_category, CATS_K)], 1)
