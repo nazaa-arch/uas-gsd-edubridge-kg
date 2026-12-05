@@ -42,7 +42,7 @@ Tugas utama: *heterogeneous link prediction* pada `teaches_skill` (skill industr
 | Mata kuliah (setelah filter MK umum/placeholder) | 533 |
 | Lowongan Data/AI Indonesia (unik, relevan) | 294 |
 | Skill (kamus) | 115 |
-| Busur `teaches_skill` / `requires_skill` | 674 / 3.101 |
+| Busur `teaches_skill` / `requires_skill` | 632 / 3.101 |
 | Busur `prerequisite_of` | 36 (parsial) |
 | Pasangan `co_occurs_with` (PMI > 0, ≥ 5 lowongan) | 1.035 |
 | Tipe relasi di `HeteroData` | 9 (5 relasi + 4 `rev_*`) |
@@ -51,8 +51,8 @@ Kampus: UNESA, ITS, UNAIR, IPB, UPN Jatim, ITERA, UNS, UT, UIN Salatiga, Brawija
 
 ### Keterbatasan yang perlu dibaca
 
-- Label `teaches_skill` diekstrak dari **nama MK** (dan deskripsi bila ada; hanya ±76 MK punya silabus/RPS asli). Rata-rata ±1,3 skill per MK. Ketepatan ekstraksi belum diukur secara formal.
-- 78 dari 533 MK tidak punya skill terdeteksi; sebagian memang bukan hard skill.
+- Label `teaches_skill` diekstrak dari **nama MK** (dan deskripsi bila ada; hanya ±76 MK punya silabus/RPS asli). Rata-rata ±1,2 skill per MK. Audit gold set awal (1 penilai, 150 pasangan sebelum perbaikan): ketepatan label dari nama MK 93%, dari silabus 53%. Skill luas (Big Data, Pemrograman, dll.) lalu tidak lagi diambil dari deskripsi; pengukuran ulang oleh 3 penilai menyusul.
+- 80 dari 533 MK tidak punya skill terdeteksi; sebagian memang bukan hard skill.
 - Telkom Bandung dan Telkom Surabaya hampir identik (37 dari 39 nama MK sama). Split data uji sebaiknya per kampus atau digrup agar tidak bocor.
 - Jumlah lowongan relevan (294) di bawah target awal 500–800. Indeed dan JobStreet menjadi sumber efektif; LinkedIn/Glassdoor tidak menghasilkan deskripsi.
 - UNESA dan UNAIR memiliki kekosongan di sumbernya (lihat `data/raw/kurikulum/CATATAN_SUMBER.md`). `curriculum_year` kosong untuk UB, Telkom Surabaya, dan Telkom Bandung.

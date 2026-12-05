@@ -157,10 +157,15 @@ cn["description_text"] = cn.course_id.map(desc).fillna(""); cn["description_sour
 RX = {n: re.compile(r"(?<![a-z0-9+#])(?:" + p + r")(?![a-z0-9])", re.I) for n, _, p, _ in TAXONOMY}
 sk = pd.read_csv(PROC / "nodes_skill.csv"); SID = dict(zip(sk.skill_name, sk.skill_id))
 hits = lambda t: {n: len(rx.findall(str(t))) for n, rx in RX.items() if rx.search(str(t))}
+# Skill luas yang tidak diambil dari deskripsi/silabus. Audit gold set (penilai Sandi, 45 pasangan silabus): ketepatan label silabus hanya 53%,
+# dan kesalahan terkumpul pada kata umum yang disebut sambil lalu (mis. "big data", "pemrograman", "matriks", "graf" di Matematika Diskrit).
+# Skill ini tetap diambil bila muncul di NAMA MK (ketepatan 93%). Skill spesifik/alat (Python, Hadoop, Spark, ...) tetap boleh dari deskripsi.
+DESC_SKIP = {"Big Data", "Pemrograman", "Aljabar Linear", "Kalkulus", "Graph / Knowledge Graph", "Software Engineering", "Cloud Computing",
+             "Regresi", "SAS/SPSS", "Analisis Multivariat", "Analisis Spasial", "Struktur Data dan Algoritma"}
 es = []
 for r in cn.itertuples():
     nh, th = hits(r.course_name + " | " + r.name_en), hits(r.description_text)
-    for n in set(nh) | {k for k, v in th.items() if v >= 2}:
+    for n in set(nh) | {k for k, v in th.items() if v >= 2 and k not in DESC_SKIP}:
         w = 1.0 if n in nh else (0.8 if th[n] >= 4 else 0.6)
         es.append({"course_id": r.course_id, "skill_id": SID[n], "relation_type": "teaches_skill", "confidence_weight": w, "match_source": "nama" if n in nh else "silabus"})
 es = pd.DataFrame(es).sort_values(["course_id", "skill_id"]).reset_index(drop=True)  # urut deterministik (iterasi set string tidak stabil antar proses)
