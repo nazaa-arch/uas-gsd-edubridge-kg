@@ -1,0 +1,172 @@
+{
+ "simpul": {
+  "Program_Studi": 12,
+  "Mata_Kuliah": 533,
+  "Job_Role": 474,
+  "Skill": 115,
+  "total": 1134
+ },
+ "busur_per_jenis": {
+  "program_studi/memiliki_mk/mata_kuliah": 533,
+  "mata_kuliah/teaches_skill/skill": 632,
+  "job_role/requires_skill/skill": 4876,
+  "mata_kuliah/rev_memiliki_mk/program_studi": 533,
+  "skill/rev_teaches_skill/mata_kuliah": 632,
+  "skill/rev_requires_skill/job_role": 4876,
+  "skill/co_occurs_with/skill": 2720,
+  "mata_kuliah/prerequisite_of/mata_kuliah": 36,
+  "mata_kuliah/rev_prerequisite_of/mata_kuliah": 36
+ },
+ "total_busur_terarah": 14874,
+ "komponen": {
+  "jumlah": 10,
+  "terbesar": 1125,
+  "simpul_terisolasi": 9,
+  "Job_Role_terisolasi": 8,
+  "Skill_terisolasi": [
+   "Julia"
+  ]
+ },
+ "mk_tanpa_teaches_skill": 80,
+ "lowongan_tanpa_skill": 8,
+ "skill_cakupan": {
+  "di_MK_dan_lowongan": 63,
+  "hanya_lowongan": 38,
+  "hanya_MK": 13,
+  "tidak_keduanya": 1
+ },
+ "sparsity": {
+  "MK_x_Skill": 0.9897,
+  "Job_x_Skill": 0.9105
+ },
+ "rata_skill_per_MK": 1.19,
+ "rata_skill_per_lowongan": 10.29,
+ "requires_wajib_vs_tambahan": [
+  4315,
+  561
+ ],
+ "top5_derajat_skill": [
+  [
+   "Statistika",
+   267,
+   66,
+   201
+  ],
+  [
+   "Kecerdasan Buatan",
+   244,
+   13,
+   231
+  ],
+  [
+   "SQL",
+   230,
+   5,
+   225
+  ],
+  [
+   "Analitik Data",
+   229,
+   48,
+   181
+  ],
+  [
+   "Python",
+   219,
+   6,
+   213
+  ]
+ ],
+ "co_occurs": {
+  "pasangan": 1360,
+  "kepadatan": 0.3473,
+  "simpul_aktif": 89,
+  "komponen_terbesar": 89,
+  "skill_tanpa_pasangan": 26,
+  "heterofili_lintas_kategori": 0.7066,
+  "pasangan_lintas_kategori": 961
+ },
+ "top10_betweenness": [
+  [
+   "Python",
+   0.0576,
+   79
+  ],
+  [
+   "SQL",
+   0.0459,
+   72
+  ],
+  [
+   "Kecerdasan Buatan",
+   0.0255,
+   55
+  ],
+  [
+   "Machine Learning",
+   0.0243,
+   65
+  ],
+  [
+   "Statistika",
+   0.0241,
+   47
+  ],
+  [
+   "Cloud Computing",
+   0.0214,
+   65
+  ],
+  [
+   "Optimasi",
+   0.0155,
+   61
+  ],
+  [
+   "Data Pipeline",
+   0.0103,
+   52
+  ],
+  [
+   "Deployment Model/Aplikasi",
+   0.0095,
+   53
+  ],
+  [
+   "Tata Kelola Data",
+   0.0083,
+   45
+  ]
+ ],
+ "rata_kategori_per_lowongan": 3.65,
+ "rata_kategori_per_MK_berbusur": 1.17,
+ "klaster_peran": {
+  "DA": 191,
+  "MLE": 153,
+  "DS": 52,
+  "DE": 52,
+  "BI": 26
+ },
+ "jenjang": {
+  "Mid": 229,
+  "Senior": 135,
+  "Junior": 84,
+  "Intern": 26
+ },
+ "kategori_skill": {
+  "Stats/Math": 25,
+  "ML/AI": 24,
+  "Data Eng": 20,
+  "MLOps/Cloud": 17,
+  "Programming": 16,
+  "BI/Viz": 13
+ },
+ "jenis_skill": {
+  "konsep": 74,
+  "tool": 41
+ },
+ "teaches_per_sumber": {
+  "nama": 520,
+  "silabus": 112
+ }
+}
