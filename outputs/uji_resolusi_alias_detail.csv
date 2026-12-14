@@ -1,0 +1,367 @@
+alias,skill,si,rank_keyword,rank_embedding,top1_embedding
+pandas,Python,0,116,27,Kalkulus
+numpy,Python,0,116,17,MLOps
+r programming,R,1,1,1,R
+bahasa r,R,1,1,1,R
+r language,R,1,1,1,R
+rstudio,R,1,116,4,Kalkulus
+r studio,R,1,1,1,R
+mysql,SQL,2,116,1,SQL
+sql server,SQL,2,1,1,SQL
+t-sql,SQL,2,1,1,SQL
+pl/sql,SQL,2,1,1,SQL
+typescript,JavaScript,5,116,1,JavaScript
+desain web,JavaScript,5,116,9,Internet of Things
+web development,JavaScript,5,116,8,Internet of Things
+html,JavaScript,5,116,1,JavaScript
+css,JavaScript,5,116,7,MLOps
+c++,C/C++,6,1,1,C/C++
+c#,C/C++,6,116,1,C/C++
+.net,C/C++,6,116,47,Internet of Things
+bash,Shell/Bash,7,1,1,Shell/Bash
+powershell,Shell/Bash,7,116,9,Power BI
+version control,Git,8,116,33,Pemrograman
+sas,SAS/SPSS,10,1,1,SAS/SPSS
+spss,SAS/SPSS,10,1,2,MLOps
+stata,SAS/SPSS,10,116,94,Kalkulus
+eviews,SAS/SPSS,10,116,76,Pemrograman
+pemprograman,Pemrograman,12,116,1,Pemrograman
+programming,Pemrograman,12,116,1,Pemrograman
+coding,Pemrograman,12,116,2,Infrastructure as Code
+struktur data,Struktur Data dan Algoritma,13,1,1,Struktur Data dan Algoritma
+algoritme,Struktur Data dan Algoritma,13,116,1,Struktur Data dan Algoritma
+oop,Pemrograman Berorientasi Objek,14,116,38,NLP
+berorientasi objek,Pemrograman Berorientasi Objek,14,1,1,Pemrograman Berorientasi Objek
+berorientasi fungsi,Pemrograman Berorientasi Objek,14,1,1,Pemrograman Berorientasi Objek
+rekayasa perangkat lunak,Software Engineering,15,116,1,Software Engineering
+sdlc,Software Engineering,15,116,28,NLP
+software testing,Software Engineering,15,1,1,Software Engineering
+clean code,Software Engineering,15,116,10,Infrastructure as Code
+perangkat lunak,Software Engineering,15,116,1,Software Engineering
+statistical,Statistika,16,116,1,Statistika
+inferensi,Statistika,16,116,12,Pengujian Hipotesis
+inference,Statistika,16,116,15,Pengujian Hipotesis
+probability,Probabilitas,17,116,1,Probabilitas
+peluang,Probabilitas,17,116,9,NLP
+teori peluang,Probabilitas,17,116,1,Probabilitas
+regression,Regresi,18,116,46,R
+model linear,Regresi,18,116,71,Evaluasi Model
+linear model,Regresi,18,116,69,Evaluasi Model
+glm,Regresi,18,116,23,MLOps
+uji hipotesis,Pengujian Hipotesis,19,1,1,Pengujian Hipotesis
+significance test,Pengujian Hipotesis,19,116,1,Pengujian Hipotesis
+aljabar linier,Aljabar Linear,20,1,1,Aljabar Linear
+aljabar matriks,Aljabar Linear,20,1,1,Aljabar Linear
+linear algebra,Aljabar Linear,20,1,4,Matematika Diskrit
+matriks,Aljabar Linear,20,116,23,MATLAB
+calculus,Kalkulus,21,116,13,Matematika Diskrit
+optimization,Optimasi,22,116,1,Optimasi
+optimisasi,Optimasi,22,116,1,Optimasi
+riset operasi,Optimasi,22,116,27,NLP
+operations research,Optimasi,22,116,28,Teknik Sampling
+metaheuristik,Optimasi,22,116,18,Pemodelan Stokastik
+metaheuristic,Optimasi,22,116,20,Simulasi
+swarm,Optimasi,22,116,7,Clustering
+deret waktu,Analisis Deret Waktu,23,1,1,Analisis Deret Waktu
+runtun waktu,Analisis Deret Waktu,23,1,1,Analisis Deret Waktu
+forecasting,Analisis Deret Waktu,23,116,23,Optimasi
+peramalan,Analisis Deret Waktu,23,116,46,MLOps
+bayesian,Statistika Bayesian,24,1,4,Kubernetes
+bayes,Statistika Bayesian,24,116,5,Kubernetes
+peubah ganda,Analisis Multivariat,25,116,20,MLOps
+multivariate,Analisis Multivariat,25,116,1,Analisis Multivariat
+sampling,Teknik Sampling,26,1,23,Statistika
+penarikan contoh,Teknik Sampling,26,116,4,Kalkulus
+survei sampel,Teknik Sampling,26,116,2,Perancangan Eksperimen
+survey design,Teknik Sampling,26,116,30,Sistem Rekomendasi
+perancangan percobaan,Perancangan Eksperimen,27,1,1,Perancangan Eksperimen
+pemodelan data eksperimen,Perancangan Eksperimen,27,2,6,Pemodelan Data
+experimental design,Perancangan Eksperimen,27,116,1,Perancangan Eksperimen
+analisis numerik,Metode Numerik,28,1,1,Metode Numerik
+komputasi numerik,Metode Numerik,28,1,1,Metode Numerik
+logika dan matematika diskrit,Matematika Diskrit,29,1,1,Matematika Diskrit
+stokastik,Pemodelan Stokastik,30,1,7,MLOps
+stochastic,Pemodelan Stokastik,30,116,5,Probabilitas
+markov,Pemodelan Stokastik,30,116,5,Kalkulus
+teori antrian,Pemodelan Stokastik,30,116,5,Teori Komputasi
+queuing,Pemodelan Stokastik,30,116,92,Pemrograman
+ketahanan hidup,Analisis Ketahanan Hidup,31,1,1,Analisis Ketahanan Hidup
+survival analysis,Analisis Ketahanan Hidup,31,116,1,Analisis Ketahanan Hidup
+daya tahan,Analisis Ketahanan Hidup,31,116,2,Teknik Sampling
+spasial,Analisis Spasial,32,1,32,Kalkulus
+spatial,Analisis Spasial,32,116,7,Kalkulus
+geospatial,Analisis Spasial,32,116,2,Kubernetes
+spasiotemporal,Analisis Spasial,32,116,9,Kalkulus
+gis,Analisis Spasial,32,116,16,MLOps
+simulation,Simulasi,33,116,1,Simulasi
+monte carlo,Simulasi,33,116,12,Kalkulus
+resampling,Simulasi,33,116,3,Regresi
+data kategorik,Analisis Data Kategorik,34,1,1,Analisis Data Kategorik
+categorical data,Analisis Data Kategorik,34,11,1,Analisis Data Kategorik
+data panel,Ekonometrika,35,116,97,Databricks
+panel data,Ekonometrika,35,116,94,Analitik Data
+pengendalian mutu,Pengendalian Mutu Statistik,36,1,10,NLP
+pengendalian kualitas,Pengendalian Mutu Statistik,36,1,5,Teknik Sampling
+quality control,Pengendalian Mutu Statistik,36,116,2,Sistem Rekomendasi
+six sigma,Pengendalian Mutu Statistik,36,116,9,Matematika Diskrit
+nonparametrik,Statistika Nonparametrik,37,1,1,Statistika Nonparametrik
+non-parametrik,Statistika Nonparametrik,37,116,1,Statistika Nonparametrik
+nonparametric,Statistika Nonparametrik,37,116,1,Statistika Nonparametrik
+fuzzy,Logika Fuzzy,38,1,1,Logika Fuzzy
+logika komputasi,Logika Fuzzy,38,1,1,Logika Fuzzy
+pembelajaran mesin,Machine Learning,39,116,1,Machine Learning
+ml,Machine Learning,39,116,86,MLOps
+supervised,Machine Learning,39,116,49,Pemrograman
+unsupervised,Machine Learning,39,116,72,Deteksi Anomali
+statistical learning,Machine Learning,39,1,2,Pengendalian Mutu Statistik
+ml model,Machine Learning,39,116,33,Evaluasi Model
+neural network,Deep Learning,40,116,2,Machine Learning
+jaringan saraf,Deep Learning,40,116,27,Jaringan Komputer
+jaringan syaraf,Deep Learning,40,116,30,Jaringan Komputer
+cnn,Deep Learning,40,116,51,NLP
+rnn,Deep Learning,40,116,37,NLP
+lstm,Deep Learning,40,116,75,dbt
+natural language,NLP,41,116,7,Kalkulus
+pemrosesan bahasa,NLP,41,116,5,MLOps
+pemrosesan teks,NLP,41,116,4,Pemrograman
+pengolahan bahasa,NLP,41,116,6,Pemrograman
+text mining,NLP,41,116,43,Data Mining
+penambangan teks,NLP,41,116,7,Kalkulus
+analisis data teks,NLP,41,116,38,Analitik Data
+bahasa alami,NLP,41,116,13,Kalkulus
+visi komputer,Computer Vision,42,116,4,Jaringan Komputer
+pengenalan suara,Computer Vision,42,116,57,MLOps
+speech recognition,Computer Vision,42,116,60,Klasifikasi
+pengolahan citra,Computer Vision,42,116,92,Teknik Sampling
+pengolahan sinyal,Computer Vision,42,116,39,Teknik Sampling
+pemrosesan sinyal,Computer Vision,42,116,35,Perancangan Eksperimen
+signal processing,Computer Vision,42,116,15,Teknik Sampling
+image analysis,Computer Vision,42,116,2,Visualisasi Data
+analisis citra,Computer Vision,42,116,83,Analitik Data
+image processing,Computer Vision,42,116,2,Visualisasi Data
+image recognition,Computer Vision,42,116,2,Visualisasi Data
+pengenalan pola,Computer Vision,42,116,72,Klasifikasi
+pattern recognition,Computer Vision,42,116,26,Klasifikasi
+citra digital,Computer Vision,42,116,14,Jaringan Komputer
+object detection,Computer Vision,42,116,17,Deteksi Anomali
+kecerdasan audio,Computer Vision,42,116,41,Pemrograman
+generative ai,Generative AI / LLM,43,1,1,Generative AI / LLM
+genai,Generative AI / LLM,43,116,5,Klasifikasi
+large language model,Generative AI / LLM,43,116,13,Pemrograman Berorientasi Objek
+chatgpt,Generative AI / LLM,43,116,53,dbt
+openai,Generative AI / LLM,43,116,75,NLP
+prompt engineering,Generative AI / LLM,43,116,16,Pemrograman
+foundation model,Generative AI / LLM,43,116,42,Teori Komputasi
+embedding,RAG,44,116,4,Pemrograman
+penambangan data,Data Mining,45,1,1,Data Mining
+knowledge discovery,Data Mining,45,116,3,Kecerdasan Buatan
+klaster,Clustering,46,116,1,Clustering
+k-means,Clustering,46,116,53,Kalkulus
+segmentasi pelanggan,Clustering,46,116,1,Clustering
+customer segmentation,Clustering,46,116,1,Clustering
+classification,Klasifikasi,47,116,1,Klasifikasi
+classifier,Klasifikasi,47,116,1,Klasifikasi
+random forest,Klasifikasi,47,116,9,Probabilitas
+decision tree,Klasifikasi,47,116,3,Sistem Pendukung Keputusan
+naive bayes,Klasifikasi,47,116,41,Pengujian Hipotesis
+svm,Klasifikasi,47,116,15,MLOps
+support vector,Klasifikasi,47,116,35,Pemrograman Berorientasi Objek
+collaborative filtering,Sistem Rekomendasi,48,116,4,Clustering
+anomaly detection,Deteksi Anomali,49,116,1,Deteksi Anomali
+fraud detection,Deteksi Anomali,49,116,1,Deteksi Anomali
+outlier detection,Deteksi Anomali,49,116,2,Analitik Data
+feature selection,Feature Engineering,50,1,1,Feature Engineering
+rekayasa fitur,Feature Engineering,50,116,1,Feature Engineering
+model evaluation,Evaluasi Model,51,1,1,Evaluasi Model
+hyperparameter,Evaluasi Model,51,116,31,Statistika Nonparametrik
+model tuning,Evaluasi Model,51,1,1,Evaluasi Model
+precision,Evaluasi Model,51,116,38,Matematika Diskrit
+recall,Evaluasi Model,51,116,58,Regresi
+artificial intelligence,Kecerdasan Buatan,53,116,1,Kecerdasan Buatan
+kecerdasan artifisial,Kecerdasan Buatan,53,1,2,Kalkulus
+sistem cerdas,Kecerdasan Buatan,53,116,1,Kecerdasan Buatan
+ai,Kecerdasan Buatan,53,116,21,NLP
+knowledge graph,Graph / Knowledge Graph,54,1,1,Graph / Knowledge Graph
+neo4j,Graph / Knowledge Graph,54,116,114,Pemrograman
+graf,Graph / Knowledge Graph,54,116,2,R
+gnn,Graph / Knowledge Graph,54,116,78,NLP
+network analysis,Graph / Knowledge Graph,54,116,12,Jaringan Komputer
+keras,TensorFlow,55,116,67,MLOps
+torch,PyTorch,56,116,19,Apache Spark
+sklearn,Scikit-learn,57,116,39,MLOps
+lightgbm,XGBoost,58,116,3,Big Data
+catboost,XGBoost,58,116,30,Kalkulus
+gradient boosting,XGBoost,58,116,19,Reinforcement Learning
+bert,Hugging Face / Transformers,59,116,42,MLOps
+llamaindex,LangChain,60,116,10,MLOps
+agentic,LangChain,60,116,26,Pemrograman
+bioinformatics,Bioinformatika,61,116,1,Bioinformatika
+genomi,Bioinformatika,61,116,1,Bioinformatika
+decision support,Sistem Pendukung Keputusan,62,116,1,Sistem Pendukung Keputusan
+sistem pengambilan keputusan,Sistem Pendukung Keputusan,62,1,1,Sistem Pendukung Keputusan
+decision making system,Sistem Pendukung Keputusan,62,116,1,Sistem Pendukung Keputusan
+database,Basis Data,63,116,16,SQL
+rdbms,Basis Data,63,116,23,dbt
+manajemen data,Basis Data,63,1,7,Pemodelan Data
+data management,Basis Data,63,1,14,Pemodelan Data
+dbms,Basis Data,63,116,23,dbt
+mongodb,NoSQL,64,116,80,Kubernetes
+cassandra,NoSQL,64,116,40,Julia
+redis,NoSQL,64,116,87,R
+elasticsearch,NoSQL,64,116,108,RAG
+dynamodb,NoSQL,64,116,114,Pemodelan Stokastik
+etl,ETL / ELT,65,1,4,NLP
+elt,ETL / ELT,65,1,11,NLP
+data integration,ETL / ELT,65,116,72,Pemodelan Data
+integrasi data,ETL / ELT,65,116,75,Pemodelan Data
+integrasi aplikasi,ETL / ELT,65,116,20,Pemrograman
+pipeline data,Data Pipeline,66,1,1,Data Pipeline
+data ingestion,Data Pipeline,66,1,14,Pengambilan Data (Scraping)
+batch processing,Data Pipeline,66,116,13,Teknik Sampling
+pergudangan data,Data Warehouse,67,1,15,Analitik Data
+dwh,Data Warehouse,67,116,102,NLP
+olap,Data Warehouse,67,116,84,RAG
+lakehouse,Data Lake,68,116,1,Data Lake
+spark,Apache Spark,69,1,1,Apache Spark
+pyspark,Apache Spark,69,116,97,Kalkulus
+hdfs,Hadoop,70,116,41,Linux
+hive,Hadoop,70,116,5,RAG
+mapreduce,Hadoop,70,116,12,Kalkulus
+rabbitmq,Kafka,71,116,91,MLOps
+flink,Kafka,71,116,67,MLOps
+dagster,Airflow,72,116,73,MLOps
+prefect,Airflow,72,116,101,Kalkulus
+luigi,Airflow,72,116,82,MLOps
+dimensional model,Pemodelan Data,75,116,6,Evaluasi Model
+star schema,Pemodelan Data,75,116,49,Pemodelan Stokastik
+erd,Pemodelan Data,75,116,60,NLP
+data architecture,Pemodelan Data,75,1,2,Struktur Data dan Algoritma
+arsitektur data,Pemodelan Data,75,1,1,Pemodelan Data
+data wrangling,Data Wrangling / Cleaning,76,1,1,Data Wrangling / Cleaning
+data cleaning,Data Wrangling / Cleaning,76,1,1,Data Wrangling / Cleaning
+data cleansing,Data Wrangling / Cleaning,76,11,1,Data Wrangling / Cleaning
+data preparation,Data Wrangling / Cleaning,76,11,13,Pemodelan Data
+pembersihan data,Data Wrangling / Cleaning,76,11,3,Analisis Deret Waktu
+data preprocessing,Data Wrangling / Cleaning,76,11,4,Pemodelan Data
+data munging,Data Wrangling / Cleaning,76,11,3,Pengambilan Data (Scraping)
+data transformation,Data Wrangling / Cleaning,76,11,14,Pemodelan Data
+data governance,Tata Kelola Data,77,11,60,Pemodelan Data
+data quality,Tata Kelola Data,77,11,47,Analitik Data
+kualitas data,Tata Kelola Data,77,11,50,Analitik Data
+data catalog,Tata Kelola Data,77,11,34,Data Warehouse
+master data,Tata Kelola Data,77,11,47,Analitik Data
+metadata,Tata Kelola Data,77,116,39,Pemodelan Data
+web scraping,Pengambilan Data (Scraping),82,1,3,Data Wrangling / Cleaning
+scraping,Pengambilan Data (Scraping),82,1,5,RAG
+crawling,Pengambilan Data (Scraping),82,116,30,MLOps
+data acquisition,Pengambilan Data (Scraping),82,11,4,Data Mining
+akuisisi data,Pengambilan Data (Scraping),82,11,4,Pemodelan Data
+visualisasi,Visualisasi Data,83,1,1,Visualisasi Data
+data viz,Visualisasi Data,83,1,2,Analitik Data
+visualization,Visualisasi Data,83,116,1,Visualisasi Data
+matplotlib,Visualisasi Data,83,116,29,Simulasi
+seaborn,Visualisasi Data,83,116,107,Docker
+plotly,Visualisasi Data,83,116,53,Simulasi
+ggplot,Visualisasi Data,83,116,12,Graph / Knowledge Graph
+data studio,Looker,86,116,80,Data Warehouse
+metabase,Metabase / Superset,87,1,1,Metabase / Superset
+superset,Metabase / Superset,87,1,1,Metabase / Superset
+qlik,Metabase / Superset,87,116,110,Kalkulus
+microstrategy,Metabase / Superset,87,116,57,Pemrograman
+cognos,Metabase / Superset,87,116,114,Kalkulus
+pentaho,Metabase / Superset,87,116,113,Kalkulus
+excel,Microsoft Excel,88,1,1,Microsoft Excel
+spreadsheet,Microsoft Excel,88,116,1,Microsoft Excel
+google sheets,Microsoft Excel,88,116,6,Google Cloud
+vlookup,Microsoft Excel,88,116,68,MLOps
+pivot table,Microsoft Excel,88,116,19,Tableau
+vba,Microsoft Excel,88,116,90,dbt
+kecerdasan bisnis,Business Intelligence,90,116,1,Business Intelligence
+intelijen bisnis,Business Intelligence,90,116,1,Business Intelligence
+bi,Business Intelligence,90,116,50,Kalkulus
+business analytics,Analitika Bisnis,91,116,1,Analitika Bisnis
+analitik bisnis,Analitika Bisnis,91,1,1,Analitika Bisnis
+business analysis,Analitika Bisnis,91,116,1,Analitika Bisnis
+product analytics,Analitika Bisnis,91,116,1,Analitika Bisnis
+marketing analytics,Analitika Bisnis,91,116,1,Analitika Bisnis
+data reporting,Pelaporan / Reporting,92,1,8,Analitik Data
+pelaporan data,Pelaporan / Reporting,92,1,8,Statistika
+storytelling,Data Storytelling,93,1,1,Data Storytelling
+data intuition,Data Storytelling,93,1,12,Analitik Data
+wawasan data,Data Storytelling,93,1,7,Analitik Data
+exploratory data,Eksplorasi Data (EDA),94,11,3,Analitik Data
+eksplorasi data,Eksplorasi Data (EDA),94,1,4,Analitik Data
+eksploratori,Eksplorasi Data (EDA),94,116,45,Pemodelan Stokastik
+eksploratif,Eksplorasi Data (EDA),94,116,36,Pemodelan Stokastik
+eda,Eksplorasi Data (EDA),94,1,7,NLP
+amazon web services,AWS,95,116,8,Google Cloud
+s3,AWS,95,116,1,AWS
+ec2,AWS,95,116,7,ETL / ELT
+sagemaker,AWS,95,116,33,Pemodelan Stokastik
+lambda,AWS,95,116,7,Kalkulus
+glue,AWS,95,116,39,RAG
+gcp,Google Cloud,96,116,89,NLP
+vertex ai,Google Cloud,96,116,109,Kalkulus
+dataflow,Google Cloud,96,116,43,Pemodelan Data
+dataproc,Google Cloud,96,116,68,Databricks
+synapse,Azure,97,116,61,MATLAB
+data factory,Azure,97,116,55,Data Warehouse
+komputasi awan,Cloud Computing,98,116,1,Cloud Computing
+teknologi cloud,Cloud Computing,98,1,1,Cloud Computing
+cloud,Cloud Computing,98,1,1,Cloud Computing
+k8s,Kubernetes,100,116,5,Tata Kelola Data
+helm,Kubernetes,100,116,10,NLP
+jenkins,CI/CD,101,116,92,MLOps
+github actions,CI/CD,101,116,114,Git
+gitlab ci,CI/CD,101,1,90,MLOps
+devops,CI/CD,101,116,112,MLOps
+machine learning operations,MLOps,102,116,55,Machine Learning
+mlflow,MLOps,102,116,1,MLOps
+kubeflow,MLOps,102,116,1,MLOps
+model monitoring,MLOps,102,116,66,Evaluasi Model
+model registry,MLOps,102,116,86,Pemodelan Data
+feature store,MLOps,102,116,45,Feature Engineering
+model deployment,Deployment Model/Aplikasi,103,1,1,Deployment Model/Aplikasi
+deployment aplikasi,Deployment Model/Aplikasi,103,1,1,Deployment Model/Aplikasi
+serving model,Deployment Model/Aplikasi,103,2,2,Evaluasi Model
+inference service,Deployment Model/Aplikasi,103,116,27,Evaluasi Model
+fastapi,REST API,104,116,73,MLOps
+flask,REST API,104,116,50,MLOps
+django,REST API,104,116,50,Python
+unix,Linux,105,116,1,Linux
+sistem operasi,Linux,105,116,1,Linux
+terraform,Infrastructure as Code,106,116,34,Kalkulus
+ansible,Infrastructure as Code,106,116,40,NLP
+cloudformation,Infrastructure as Code,106,116,52,Cloud Computing
+network security,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+information security,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+privasi data,Keamanan & Privasi Data,107,1,1,Keamanan & Privasi Data
+keamanan dan integritas,Keamanan & Privasi Data,107,1,1,Keamanan & Privasi Data
+keamanan dan data privasi,Keamanan & Privasi Data,107,1,1,Keamanan & Privasi Data
+kriptografi,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+cryptography,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+enkripsi,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+encryption,Keamanan & Privasi Data,107,116,1,Keamanan & Privasi Data
+parallel computing,Komputasi Paralel,108,116,1,Komputasi Paralel
+gpu,Komputasi Paralel,108,116,57,NLP
+cuda,Komputasi Paralel,108,116,48,MLOps
+manajemen jaringan,Jaringan Komputer,109,1,1,Jaringan Komputer
+networking,Jaringan Komputer,109,116,1,Jaringan Komputer
+iot,Internet of Things,110,116,33,NLP
+pemodelan matematika,Matematika,111,1,1,Matematika
+mathematics for data science,Matematika,111,116,2,Matematika Diskrit
+basic mathematics,Matematika,111,116,1,Matematika
+financial mathematics,Matematika,111,116,1,Matematika
+teori bahasa,Teori Komputasi,112,1,1,Teori Komputasi
+automata,Teori Komputasi,112,116,15,Pemrograman
+sistem even diskrit,Teori Komputasi,112,116,5,Pemrograman
+discrete event,Teori Komputasi,112,116,7,Probabilitas
+analisis data,Analitik Data,113,2,1,Analitik Data
+analisa data,Analitik Data,113,1,1,Analitik Data
+analisis media sosial,Analitik Data,113,116,13,Analisis Spasial
+data analytics,Analitik Data,113,1,1,Analitik Data
+data analysis,Analitik Data,113,1,1,Analitik Data
+social media analytics,Analitik Data,113,116,3,Analisis Spasial
+people analytics,Analitik Data,113,116,1,Analitik Data
+analytical skills,Analitik Data,113,116,1,Analitik Data
+cryptocurrency,Blockchain,114,116,1,Blockchain

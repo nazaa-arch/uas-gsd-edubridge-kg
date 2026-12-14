@@ -1,0 +1,549 @@
+{
+ "gold_agreement": [
+  {
+   "pasangan": "r1-r2",
+   "n": 141,
+   "kesepakatan": 0.901,
+   "cohen_kappa": 0.679,
+   "pabak": 0.801,
+   "gwet_ac1": 0.856,
+   "proporsi_ya": 0.809
+  },
+  {
+   "pasangan": "r1-r3",
+   "n": 147,
+   "kesepakatan": 0.816,
+   "cohen_kappa": 0.173,
+   "pabak": 0.633,
+   "gwet_ac1": 0.768,
+   "proporsi_ya": 0.881
+  },
+  {
+   "pasangan": "r1-r4",
+   "n": 146,
+   "kesepakatan": 0.692,
+   "cohen_kappa": 0.019,
+   "pabak": 0.384,
+   "gwet_ac1": 0.551,
+   "proporsi_ya": 0.805
+  },
+  {
+   "pasangan": "r2-r3",
+   "n": 141,
+   "kesepakatan": 0.83,
+   "cohen_kappa": 0.241,
+   "pabak": 0.66,
+   "gwet_ac1": 0.784,
+   "proporsi_ya": 0.879
+  },
+  {
+   "pasangan": "r2-r4",
+   "n": 141,
+   "kesepakatan": 0.688,
+   "cohen_kappa": -0.007,
+   "pabak": 0.376,
+   "gwet_ac1": 0.548,
+   "proporsi_ya": 0.809
+  },
+  {
+   "pasangan": "r3-r4",
+   "n": 147,
+   "kesepakatan": 0.796,
+   "cohen_kappa": 0.054,
+   "pabak": 0.592,
+   "gwet_ac1": 0.743,
+   "proporsi_ya": 0.884
+  }
+ ],
+ "fleiss_r1_r3": 0.398,
+ "gold_presisi": [
+  {
+   "cakupan": "150 sampel awal",
+   "sumber": "nama",
+   "n": 99,
+   "ya": 97,
+   "presisi": 0.98,
+   "ci95_wilson": "[0.929, 0.994]"
+  },
+  {
+   "cakupan": "150 sampel awal",
+   "sumber": "silabus",
+   "n": 47,
+   "ya": 26,
+   "presisi": 0.553,
+   "ci95_wilson": "[0.412, 0.686]"
+  },
+  {
+   "cakupan": "busur aktif di graf final",
+   "sumber": "nama",
+   "n": 99,
+   "ya": 97,
+   "presisi": 0.98,
+   "ci95_wilson": "[0.929, 0.994]"
+  },
+  {
+   "cakupan": "busur aktif di graf final",
+   "sumber": "silabus",
+   "n": 31,
+   "ya": 25,
+   "presisi": 0.806,
+   "ci95_wilson": "[0.637, 0.908]"
+  }
+ ],
+ "alias": [
+  {
+   "metode": "Keyword (Jaccard token)",
+   "Hits@1": 0.235,
+   "Hits@5": 0.243,
+   "MRR": 0.249,
+   "tanpa_kecocokan_sama_sekali": 0.716
+  },
+  {
+   "metode": "Embedding (kosinus)",
+   "Hits@1": 0.344,
+   "Hits@5": 0.484,
+   "MRR": 0.416,
+   "tanpa_kecocokan_sama_sekali": 0.0
+  }
+ ],
+ "hgt_best": {
+  "layers": 2,
+  "hidden": 128,
+  "dropout": 0.2,
+  "residual": true,
+  "lr": 0.001
+ },
+ "tab_mk_skill": [
+  {
+   "model": "HGT",
+   "pr_auc": "0.884 ± 0.031",
+   "roc_auc": "0.879 ± 0.031",
+   "hits10": "0.636 ± 0.086",
+   "mrr": "0.360 ± 0.064"
+  },
+  {
+   "model": "HGT-tuned",
+   "pr_auc": "0.934 ± 0.019",
+   "roc_auc": "0.931 ± 0.017",
+   "hits10": "0.792 ± 0.042",
+   "mrr": "0.536 ± 0.061"
+  },
+  {
+   "model": "R-GCN",
+   "pr_auc": "0.908 ± 0.044",
+   "roc_auc": "0.909 ± 0.041",
+   "hits10": "0.708 ± 0.114",
+   "mrr": "0.433 ± 0.106"
+  },
+  {
+   "model": "GraphSAGE",
+   "pr_auc": "0.922 ± 0.019",
+   "roc_auc": "0.922 ± 0.019",
+   "hits10": "0.757 ± 0.056",
+   "mrr": "0.475 ± 0.068"
+  },
+  {
+   "model": "MLP",
+   "pr_auc": "0.939 ± 0.021",
+   "roc_auc": "0.936 ± 0.019",
+   "hits10": "0.797 ± 0.051",
+   "mrr": "0.542 ± 0.073"
+  },
+  {
+   "model": "XGBoost",
+   "pr_auc": "0.967 ± 0.010",
+   "roc_auc": "0.960 ± 0.012",
+   "hits10": "0.885 ± 0.021",
+   "mrr": "0.718 ± 0.034"
+  }
+ ],
+ "ablasi_skill": [
+  {
+   "varian": "ID terlatih (tanpa teks)",
+   "model": "HGT-tuned",
+   "pr_auc": "0.917 ± 0.024",
+   "roc_auc": "0.899 ± 0.026",
+   "hits10": "0.747 ± 0.039",
+   "mrr": "0.537 ± 0.045"
+  },
+  {
+   "varian": "ID terlatih (tanpa teks)",
+   "model": "MLP",
+   "pr_auc": "0.918 ± 0.022",
+   "roc_auc": "0.896 ± 0.028",
+   "hits10": "0.742 ± 0.070",
+   "mrr": "0.552 ± 0.079"
+  },
+  {
+   "varian": "kategori saja / keyword (6-d)",
+   "model": "HGT-tuned",
+   "pr_auc": "0.906 ± 0.025",
+   "roc_auc": "0.905 ± 0.022",
+   "hits10": "0.705 ± 0.058",
+   "mrr": "0.408 ± 0.045"
+  },
+  {
+   "varian": "kategori saja / keyword (6-d)",
+   "model": "MLP",
+   "pr_auc": "0.799 ± 0.040",
+   "roc_auc": "0.846 ± 0.023",
+   "hits10": "0.742 ± 0.044",
+   "mrr": "0.752 ± 0.042"
+  },
+  {
+   "varian": "nama + deskripsi industri + kategori",
+   "model": "HGT-tuned",
+   "pr_auc": "0.932 ± 0.018",
+   "roc_auc": "0.931 ± 0.017",
+   "hits10": "0.780 ± 0.043",
+   "mrr": "0.519 ± 0.055"
+  },
+  {
+   "varian": "nama + deskripsi industri + kategori",
+   "model": "MLP",
+   "pr_auc": "0.931 ± 0.018",
+   "roc_auc": "0.930 ± 0.015",
+   "hits10": "0.763 ± 0.037",
+   "mrr": "0.494 ± 0.050"
+  },
+  {
+   "varian": "nama + kategori (390-d, lama)",
+   "model": "HGT-tuned",
+   "pr_auc": "0.934 ± 0.018",
+   "roc_auc": "0.931 ± 0.016",
+   "hits10": "0.789 ± 0.044",
+   "mrr": "0.531 ± 0.058"
+  },
+  {
+   "varian": "nama + kategori (390-d, lama)",
+   "model": "MLP",
+   "pr_auc": "0.930 ± 0.025",
+   "roc_auc": "0.927 ± 0.020",
+   "hits10": "0.779 ± 0.058",
+   "mrr": "0.519 ± 0.071"
+  }
+ ],
+ "tab_job_skill": [
+  {
+   "model": "HGT-tuned",
+   "pr_auc": "0.912 ± 0.008",
+   "roc_auc": "0.917 ± 0.007",
+   "hits10": "0.725 ± 0.022",
+   "mrr": "0.423 ± 0.023"
+  },
+  {
+   "model": "R-GCN",
+   "pr_auc": "0.904 ± 0.011",
+   "roc_auc": "0.910 ± 0.010",
+   "hits10": "0.697 ± 0.022",
+   "mrr": "0.394 ± 0.026"
+  },
+  {
+   "model": "GraphSAGE",
+   "pr_auc": "0.905 ± 0.010",
+   "roc_auc": "0.912 ± 0.008",
+   "hits10": "0.702 ± 0.019",
+   "mrr": "0.402 ± 0.023"
+  },
+  {
+   "model": "MLP",
+   "pr_auc": "0.903 ± 0.009",
+   "roc_auc": "0.909 ± 0.007",
+   "hits10": "0.698 ± 0.026",
+   "mrr": "0.397 ± 0.021"
+  },
+  {
+   "model": "XGBoost",
+   "pr_auc": "0.906 ± 0.005",
+   "roc_auc": "0.910 ± 0.005",
+   "hits10": "0.721 ± 0.014",
+   "mrr": "0.417 ± 0.010"
+  },
+  {
+   "model": "Popularitas",
+   "pr_auc": "0.811 ± 0.010",
+   "roc_auc": "0.836 ± 0.008",
+   "hits10": "0.494 ± 0.014",
+   "mrr": "0.227 ± 0.010"
+  },
+  {
+   "model": "Ko-okurensi",
+   "pr_auc": "0.741 ± 0.011",
+   "roc_auc": "0.773 ± 0.008",
+   "hits10": "0.581 ± 0.020",
+   "mrr": "0.287 ± 0.014"
+  }
+ ],
+ "tab_coldstart": [
+  {
+   "model": "HGT-tuned",
+   "skill_recall10": "0.517 ± 0.018",
+   "skill_ndcg10": "0.612 ± 0.021",
+   "mk_ndcg10": "0.670 ± 0.026",
+   "pr_auc": "0.883 ± 0.013"
+  },
+  {
+   "model": "R-GCN",
+   "skill_recall10": "0.517 ± 0.022",
+   "skill_ndcg10": "0.616 ± 0.024",
+   "mk_ndcg10": "0.666 ± 0.022",
+   "pr_auc": "0.886 ± 0.011"
+  },
+  {
+   "model": "GraphSAGE",
+   "skill_recall10": "0.519 ± 0.014",
+   "skill_ndcg10": "0.618 ± 0.017",
+   "mk_ndcg10": "0.672 ± 0.024",
+   "pr_auc": "0.882 ± 0.011"
+  },
+  {
+   "model": "MLP",
+   "skill_recall10": "0.520 ± 0.019",
+   "skill_ndcg10": "0.624 ± 0.025",
+   "mk_ndcg10": "0.673 ± 0.026",
+   "pr_auc": "0.886 ± 0.012"
+  },
+  {
+   "model": "XGBoost",
+   "skill_recall10": "0.526 ± 0.019",
+   "skill_ndcg10": "0.627 ± 0.024",
+   "mk_ndcg10": "0.704 ± 0.024",
+   "pr_auc": "0.884 ± 0.013"
+  },
+  {
+   "model": "Popularitas",
+   "skill_recall10": "0.423 ± 0.017",
+   "skill_ndcg10": "0.474 ± 0.020",
+   "mk_ndcg10": "0.625 ± 0.026",
+   "pr_auc": "0.815 ± 0.014"
+  }
+ ],
+ "kesiapan": [
+  {
+   "univ_short": "UNESA",
+   "DA": 0.504,
+   "DS": 0.537,
+   "DE": 0.419,
+   "MLE": 0.546,
+   "BI": 0.436
+  },
+  {
+   "univ_short": "ITS",
+   "DA": 0.616,
+   "DS": 0.662,
+   "DE": 0.574,
+   "MLE": 0.549,
+   "BI": 0.584
+  },
+  {
+   "univ_short": "UNAIR",
+   "DA": 0.454,
+   "DS": 0.47,
+   "DE": 0.352,
+   "MLE": 0.33,
+   "BI": 0.412
+  },
+  {
+   "univ_short": "IPB",
+   "DA": 0.38,
+   "DS": 0.441,
+   "DE": 0.231,
+   "MLE": 0.319,
+   "BI": 0.308
+  },
+  {
+   "univ_short": "UPN",
+   "DA": 0.607,
+   "DS": 0.711,
+   "DE": 0.579,
+   "MLE": 0.561,
+   "BI": 0.593
+  },
+  {
+   "univ_short": "ITERA",
+   "DA": 0.523,
+   "DS": 0.557,
+   "DE": 0.429,
+   "MLE": 0.482,
+   "BI": 0.461
+  },
+  {
+   "univ_short": "UNS",
+   "DA": 0.503,
+   "DS": 0.499,
+   "DE": 0.398,
+   "MLE": 0.43,
+   "BI": 0.471
+  },
+  {
+   "univ_short": "UT",
+   "DA": 0.461,
+   "DS": 0.49,
+   "DE": 0.369,
+   "MLE": 0.423,
+   "BI": 0.401
+  },
+  {
+   "univ_short": "UIN Salatiga",
+   "DA": 0.57,
+   "DS": 0.639,
+   "DE": 0.486,
+   "MLE": 0.593,
+   "BI": 0.533
+  },
+  {
+   "univ_short": "UB",
+   "DA": 0.49,
+   "DS": 0.54,
+   "DE": 0.397,
+   "MLE": 0.483,
+   "BI": 0.433
+  },
+  {
+   "univ_short": "Telkom Surabaya",
+   "DA": 0.492,
+   "DS": 0.514,
+   "DE": 0.418,
+   "MLE": 0.453,
+   "BI": 0.431
+  },
+  {
+   "univ_short": "Telkom Bandung",
+   "DA": 0.487,
+   "DS": 0.503,
+   "DE": 0.413,
+   "MLE": 0.447,
+   "BI": 0.426
+  }
+ ],
+ "skill_gap_makna": [
+  {
+   "skill": "NLP",
+   "kosinus_industri_vs_kampus": 0.459
+  },
+  {
+   "skill": "Pengujian Hipotesis",
+   "kosinus_industri_vs_kampus": 0.537
+  },
+  {
+   "skill": "Computer Vision",
+   "kosinus_industri_vs_kampus": 0.615
+  },
+  {
+   "skill": "Analisis Deret Waktu",
+   "kosinus_industri_vs_kampus": 0.632
+  },
+  {
+   "skill": "Analisis Spasial",
+   "kosinus_industri_vs_kampus": 0.637
+  },
+  {
+   "skill": "C/C++",
+   "kosinus_industri_vs_kampus": 0.651
+  },
+  {
+   "skill": "Probabilitas",
+   "kosinus_industri_vs_kampus": 0.666
+  },
+  {
+   "skill": "Clustering",
+   "kosinus_industri_vs_kampus": 0.69
+  }
+ ],
+ "rata_kosinus_industri_kampus": 0.773,
+ "data": {
+  "program_studi": 12,
+  "mata_kuliah": 533,
+  "job_role": 474,
+  "skill": 115,
+  "teaches_skill": 632,
+  "requires_skill": 4876,
+  "co_occurs_pairs": 1360
+ },
+ "oof_per_sumber": [
+  {
+   "model": "GraphSAGE",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "0.931 ± 0.021",
+   "skor_rata_positif": 0.787
+  },
+  {
+   "model": "HGT",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "0.886 ± 0.032",
+   "skor_rata_positif": 0.773
+  },
+  {
+   "model": "Kamus (nama MK)",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "(aturan)",
+   "skor_rata_positif": 1.0
+  },
+  {
+   "model": "MLP",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "0.946 ± 0.019",
+   "skor_rata_positif": 0.766
+  },
+  {
+   "model": "R-GCN",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "0.918 ± 0.038",
+   "skor_rata_positif": 0.784
+  },
+  {
+   "model": "XGBoost",
+   "sumber": "nama",
+   "n_busur": 520,
+   "roc_auc": "0.974 ± 0.012",
+   "skor_rata_positif": 0.824
+  },
+  {
+   "model": "GraphSAGE",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "0.874 ± 0.050",
+   "skor_rata_positif": 0.634
+  },
+  {
+   "model": "HGT",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "0.843 ± 0.075",
+   "skor_rata_positif": 0.674
+  },
+  {
+   "model": "Kamus (nama MK)",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "(aturan)",
+   "skor_rata_positif": 0.0
+  },
+  {
+   "model": "MLP",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "0.880 ± 0.051",
+   "skor_rata_positif": 0.569
+  },
+  {
+   "model": "R-GCN",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "0.858 ± 0.090",
+   "skor_rata_positif": 0.641
+  },
+  {
+   "model": "XGBoost",
+   "sumber": "silabus",
+   "n_busur": 112,
+   "roc_auc": "0.871 ± 0.063",
+   "skor_rata_positif": 0.433
+  }
+ ]
+}

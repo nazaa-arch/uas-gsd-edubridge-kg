@@ -1,0 +1,14 @@
+tugas,metrik,A,B,n_pasangan,selisih_rata_A_min_B,A_menang,p_wilcoxon
+MK→Skill,pr_auc,HGT-tuned,HGT,25,0.05,96%,0.0
+MK→Skill,pr_auc,HGT-tuned,R-GCN,25,0.0257,76%,0.0067
+MK→Skill,pr_auc,HGT-tuned,GraphSAGE,25,0.0119,68%,0.016
+MK→Skill,pr_auc,HGT-tuned,MLP,25,-0.005,44%,0.22
+MK→Skill,pr_auc,HGT-tuned,XGBoost,25,-0.033,0%,0.0
+Job→Skill,pr_auc,HGT-tuned,R-GCN,15,0.008,67%,0.0353
+Job→Skill,pr_auc,HGT-tuned,GraphSAGE,15,0.0066,60%,0.0479
+Job→Skill,pr_auc,HGT-tuned,MLP,15,0.0085,73%,0.0043
+Job→Skill,pr_auc,HGT-tuned,XGBoost,15,0.0054,80%,0.0554
+Job→Skill,pr_auc,HGT-tuned,Popularitas,15,0.1008,100%,0.0001
+Job→Skill→MK (cold-start),mk_ndcg10,HGT-tuned,MLP,15,-0.003,53%,0.4212
+Job→Skill→MK (cold-start),mk_ndcg10,HGT-tuned,XGBoost,15,-0.034,0%,0.0001
+Job→Skill→MK (cold-start),mk_ndcg10,HGT-tuned,Popularitas,15,0.0451,100%,0.0001

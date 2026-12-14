@@ -1,0 +1,9 @@
+varian,model,pr_auc,roc_auc,hits10,mrr
+ID terlatih (tanpa teks),HGT-tuned,0.917 ± 0.024,0.899 ± 0.026,0.747 ± 0.039,0.537 ± 0.045
+ID terlatih (tanpa teks),MLP,0.918 ± 0.022,0.896 ± 0.028,0.742 ± 0.070,0.552 ± 0.079
+kategori saja / keyword (6-d),HGT-tuned,0.906 ± 0.025,0.905 ± 0.022,0.705 ± 0.058,0.408 ± 0.045
+kategori saja / keyword (6-d),MLP,0.799 ± 0.040,0.846 ± 0.023,0.742 ± 0.044,0.752 ± 0.042
+nama + deskripsi industri + kategori,HGT-tuned,0.932 ± 0.018,0.931 ± 0.017,0.780 ± 0.043,0.519 ± 0.055
+nama + deskripsi industri + kategori,MLP,0.931 ± 0.018,0.930 ± 0.015,0.763 ± 0.037,0.494 ± 0.050
+"nama + kategori (390-d, lama)",HGT-tuned,0.934 ± 0.018,0.931 ± 0.016,0.789 ± 0.044,0.531 ± 0.058
+"nama + kategori (390-d, lama)",MLP,0.930 ± 0.025,0.927 ± 0.020,0.779 ± 0.058,0.519 ± 0.071

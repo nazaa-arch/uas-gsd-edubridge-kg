@@ -1,0 +1,181 @@
+prodi,peran,skill,kebutuhan,cakupan
+UNESA,DA,Microsoft Excel,0.634,0.009
+UNESA,DA,Dashboard,0.508,0.05
+UNESA,DA,SQL,0.45,0.011
+ITS,DA,Microsoft Excel,0.634,0.013
+ITS,DA,Power BI,0.382,0.004
+ITS,DA,Pelaporan / Reporting,0.335,0.035
+UNAIR,DA,Microsoft Excel,0.634,0.002
+UNAIR,DA,Dashboard,0.508,0.012
+UNAIR,DA,SQL,0.45,0.031
+IPB,DA,Microsoft Excel,0.634,0.005
+IPB,DA,Dashboard,0.508,0.026
+IPB,DA,Business Intelligence,0.476,0.049
+UPN,DA,Microsoft Excel,0.634,0.013
+UPN,DA,Dashboard,0.508,0.039
+UPN,DA,Power BI,0.382,0.007
+ITERA,DA,Microsoft Excel,0.634,0.013
+ITERA,DA,Dashboard,0.508,0.033
+ITERA,DA,Power BI,0.382,0.003
+UNS,DA,Microsoft Excel,0.634,0.006
+UNS,DA,Business Intelligence,0.476,0.124
+UNS,DA,Power BI,0.382,0.013
+UT,DA,Microsoft Excel,0.634,0.002
+UT,DA,Dashboard,0.508,0.011
+UT,DA,Power BI,0.382,0.004
+UIN Salatiga,DA,Microsoft Excel,0.634,0.004
+UIN Salatiga,DA,Business Intelligence,0.476,0.139
+UIN Salatiga,DA,Power BI,0.382,0.003
+UB,DA,Microsoft Excel,0.634,0.009
+UB,DA,Dashboard,0.508,0.04
+UB,DA,SQL,0.45,0.031
+Telkom Surabaya,DA,Microsoft Excel,0.634,0.004
+Telkom Surabaya,DA,Dashboard,0.508,0.029
+Telkom Surabaya,DA,SQL,0.45,0.034
+Telkom Bandung,DA,Microsoft Excel,0.634,0.004
+Telkom Bandung,DA,Dashboard,0.508,0.017
+Telkom Bandung,DA,SQL,0.45,0.034
+UNESA,DS,Python,0.788,0.057
+UNESA,DS,SQL,0.712,0.011
+UNESA,DS,Data Storytelling,0.365,0.114
+ITS,DS,Deployment Model/Aplikasi,0.423,0.013
+ITS,DS,Data Storytelling,0.365,0.266
+ITS,DS,Power BI,0.25,0.004
+UNAIR,DS,Python,0.788,0.038
+UNAIR,DS,SQL,0.712,0.031
+UNAIR,DS,Deployment Model/Aplikasi,0.423,0.032
+IPB,DS,Python,0.788,0.072
+IPB,DS,SQL,0.712,0.044
+IPB,DS,Deployment Model/Aplikasi,0.423,0.036
+UPN,DS,Dashboard,0.288,0.039
+UPN,DS,Optimasi,0.327,0.173
+UPN,DS,Tata Kelola Data,0.269,0.013
+ITERA,DS,Python,0.788,0.108
+ITERA,DS,Deployment Model/Aplikasi,0.423,0.181
+ITERA,DS,Dashboard,0.288,0.033
+UNS,DS,Python,0.788,0.156
+UNS,DS,Business Intelligence,0.346,0.124
+UNS,DS,Data Storytelling,0.365,0.205
+UT,DS,Python,0.788,0.038
+UT,DS,Deployment Model/Aplikasi,0.423,0.061
+UT,DS,Dashboard,0.288,0.011
+UIN Salatiga,DS,Python,0.788,0.057
+UIN Salatiga,DS,Business Intelligence,0.346,0.139
+UIN Salatiga,DS,Tata Kelola Data,0.269,0.006
+UB,DS,Python,0.788,0.074
+UB,DS,SQL,0.712,0.031
+UB,DS,Data Storytelling,0.365,0.105
+Telkom Surabaya,DS,Python,0.788,0.061
+Telkom Surabaya,DS,SQL,0.712,0.034
+Telkom Surabaya,DS,Deployment Model/Aplikasi,0.423,0.32
+Telkom Bandung,DS,Python,0.788,0.061
+Telkom Bandung,DS,SQL,0.712,0.034
+Telkom Bandung,DS,Deployment Model/Aplikasi,0.423,0.32
+UNESA,DE,SQL,0.75,0.011
+UNESA,DE,ETL / ELT,0.731,0.146
+UNESA,DE,Python,0.596,0.057
+ITS,DE,Tata Kelola Data,0.538,0.08
+ITS,DE,Data Pipeline,0.5,0.018
+ITS,DE,Airflow,0.308,0.007
+UNAIR,DE,SQL,0.75,0.031
+UNAIR,DE,Python,0.596,0.038
+UNAIR,DE,Tata Kelola Data,0.538,0.004
+IPB,DE,SQL,0.75,0.044
+IPB,DE,ETL / ELT,0.731,0.031
+IPB,DE,Python,0.596,0.072
+UPN,DE,Tata Kelola Data,0.538,0.013
+UPN,DE,Data Pipeline,0.5,0.068
+UPN,DE,Airflow,0.308,0.004
+ITERA,DE,ETL / ELT,0.731,0.069
+ITERA,DE,Tata Kelola Data,0.538,0.008
+ITERA,DE,Python,0.596,0.108
+UNS,DE,ETL / ELT,0.731,0.061
+UNS,DE,Tata Kelola Data,0.538,0.018
+UNS,DE,Python,0.596,0.156
+UT,DE,ETL / ELT,0.731,0.046
+UT,DE,Python,0.596,0.038
+UT,DE,Tata Kelola Data,0.538,0.006
+UIN Salatiga,DE,ETL / ELT,0.731,0.048
+UIN Salatiga,DE,Python,0.596,0.057
+UIN Salatiga,DE,Tata Kelola Data,0.538,0.006
+UB,DE,SQL,0.75,0.031
+UB,DE,ETL / ELT,0.731,0.123
+UB,DE,Python,0.596,0.074
+Telkom Surabaya,DE,SQL,0.75,0.034
+Telkom Surabaya,DE,ETL / ELT,0.731,0.116
+Telkom Surabaya,DE,Python,0.596,0.061
+Telkom Bandung,DE,SQL,0.75,0.034
+Telkom Bandung,DE,ETL / ELT,0.731,0.108
+Telkom Bandung,DE,Python,0.596,0.061
+UNESA,MLE,Python,0.542,0.057
+UNESA,MLE,LangChain,0.366,0.057
+UNESA,MLE,Deployment Model/Aplikasi,0.471,0.32
+ITS,MLE,Generative AI / LLM,0.556,0.069
+ITS,MLE,Deployment Model/Aplikasi,0.471,0.013
+ITS,MLE,REST API,0.477,0.13
+UNAIR,MLE,Kecerdasan Buatan,0.993,0.437
+UNAIR,MLE,Generative AI / LLM,0.556,0.025
+UNAIR,MLE,Python,0.542,0.038
+IPB,MLE,Generative AI / LLM,0.556,0.03
+IPB,MLE,Python,0.542,0.072
+IPB,MLE,REST API,0.477,0.01
+UPN,MLE,REST API,0.477,0.044
+UPN,MLE,LangChain,0.366,0.003
+UPN,MLE,Generative AI / LLM,0.556,0.375
+ITERA,MLE,Python,0.542,0.108
+ITERA,MLE,REST API,0.477,0.008
+ITERA,MLE,Deployment Model/Aplikasi,0.471,0.181
+UNS,MLE,Generative AI / LLM,0.556,0.12
+UNS,MLE,REST API,0.477,0.025
+UNS,MLE,Python,0.542,0.156
+UT,MLE,Generative AI / LLM,0.556,0.028
+UT,MLE,Python,0.542,0.038
+UT,MLE,REST API,0.477,0.006
+UIN Salatiga,MLE,Python,0.542,0.057
+UIN Salatiga,MLE,REST API,0.477,0.169
+UIN Salatiga,MLE,LangChain,0.366,0.107
+UB,MLE,Python,0.542,0.074
+UB,MLE,REST API,0.477,0.025
+UB,MLE,LangChain,0.366,0.107
+Telkom Surabaya,MLE,Python,0.542,0.061
+Telkom Surabaya,MLE,REST API,0.477,0.01
+Telkom Surabaya,MLE,Generative AI / LLM,0.556,0.206
+Telkom Bandung,MLE,Python,0.542,0.061
+Telkom Bandung,MLE,REST API,0.477,0.01
+Telkom Bandung,MLE,Generative AI / LLM,0.556,0.206
+UNESA,BI,Dashboard,0.846,0.05
+UNESA,BI,SQL,0.769,0.011
+UNESA,BI,Power BI,0.538,0.003
+ITS,BI,Power BI,0.538,0.004
+ITS,BI,Pelaporan / Reporting,0.538,0.035
+ITS,BI,Microsoft Excel,0.5,0.013
+UNAIR,BI,Dashboard,0.846,0.012
+UNAIR,BI,SQL,0.769,0.031
+UNAIR,BI,Pelaporan / Reporting,0.538,0.009
+IPB,BI,Dashboard,0.846,0.026
+IPB,BI,Business Intelligence,0.808,0.049
+IPB,BI,SQL,0.769,0.044
+UPN,BI,Dashboard,0.846,0.039
+UPN,BI,Power BI,0.538,0.007
+UPN,BI,Pelaporan / Reporting,0.538,0.015
+ITERA,BI,Dashboard,0.846,0.033
+ITERA,BI,Power BI,0.538,0.003
+ITERA,BI,Pelaporan / Reporting,0.538,0.022
+UNS,BI,Business Intelligence,0.808,0.124
+UNS,BI,Power BI,0.538,0.013
+UNS,BI,Pelaporan / Reporting,0.538,0.05
+UT,BI,Dashboard,0.846,0.011
+UT,BI,Power BI,0.538,0.004
+UT,BI,Python,0.538,0.038
+UIN Salatiga,BI,Business Intelligence,0.808,0.139
+UIN Salatiga,BI,Power BI,0.538,0.003
+UIN Salatiga,BI,Python,0.538,0.057
+UB,BI,Dashboard,0.846,0.04
+UB,BI,SQL,0.769,0.031
+UB,BI,Power BI,0.538,0.004
+Telkom Surabaya,BI,Dashboard,0.846,0.029
+Telkom Surabaya,BI,SQL,0.769,0.034
+Telkom Surabaya,BI,Power BI,0.538,0.006
+Telkom Bandung,BI,Dashboard,0.846,0.017
+Telkom Bandung,BI,SQL,0.769,0.034
+Telkom Bandung,BI,Power BI,0.538,0.003

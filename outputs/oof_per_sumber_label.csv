@@ -1,0 +1,13 @@
+model,sumber,n_busur,roc_auc,skor_rata_positif
+GraphSAGE,nama,520,0.931 ± 0.021,0.787
+HGT,nama,520,0.886 ± 0.032,0.773
+Kamus (nama MK),nama,520,(aturan),1.0
+MLP,nama,520,0.946 ± 0.019,0.766
+R-GCN,nama,520,0.918 ± 0.038,0.784
+XGBoost,nama,520,0.974 ± 0.012,0.824
+GraphSAGE,silabus,112,0.874 ± 0.050,0.634
+HGT,silabus,112,0.843 ± 0.075,0.674
+Kamus (nama MK),silabus,112,(aturan),0.0
+MLP,silabus,112,0.880 ± 0.051,0.569
+R-GCN,silabus,112,0.858 ± 0.090,0.641
+XGBoost,silabus,112,0.871 ± 0.063,0.433

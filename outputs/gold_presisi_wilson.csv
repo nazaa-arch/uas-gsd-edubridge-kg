@@ -1,0 +1,5 @@
+cakupan,sumber,n,ya,presisi,ci95_wilson
+150 sampel awal,nama,99,97,0.98,"[0.929, 0.994]"
+150 sampel awal,silabus,47,26,0.553,"[0.412, 0.686]"
+busur aktif di graf final,nama,99,97,0.98,"[0.929, 0.994]"
+busur aktif di graf final,silabus,31,25,0.806,"[0.637, 0.908]"
