@@ -9,10 +9,13 @@ ROOT = Path(__file__).resolve().parent.parent; OUT = ROOT / "data/raw/naza/jobs"
 KW = {"Data Scientist": "data-scientist", "Data Analyst": "data-analyst", "Data Engineer": "data-engineer",
       "Machine Learning Engineer": "machine-learning-engineer", "AI Engineer": "ai-engineer", "Business Intelligence": "business-intelligence"}
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
-ap = argparse.ArgumentParser(); ap.add_argument("--pages", type=int, default=2); ap.add_argument("--extra", action="store_true", help="pakai kata kunci tambahan"); ap.add_argument("--delay", type=float, default=1.5); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--pages", type=int, default=2); ap.add_argument("--extra", action="store_true", help="pakai kata kunci tambahan"); ap.add_argument("--intern", action="store_true", help="pakai kata kunci magang/internship"); ap.add_argument("--delay", type=float, default=1.5); a = ap.parse_args()
 EXTRA = {"Data Science": "data-science", "Analis Data": "analis-data", "Junior Data Analyst": "junior-data-analyst", "Data Science Intern": "data-science-intern",
          "BI Developer": "bi-developer", "MLOps": "mlops-engineer", "Analytics Engineer": "analytics-engineer", "Power BI": "power-bi", "NLP Engineer": "nlp-engineer", "Data Architect": "data-architect"}
+INTERN = {"Magang Data": "magang-data", "Data Analyst Intern": "data-analyst-intern", "Internship Data": "internship-data", "Magang Data Analyst": "magang-data-analyst",
+          "Data Engineer Intern": "data-engineer-intern", "Machine Learning Intern": "machine-learning-intern", "AI Intern": "ai-intern", "Business Intelligence Intern": "business-intelligence-intern"}
 if a.extra: KW = EXTRA
+if a.intern: KW = INTERN
 today = dt.date.today().isoformat()
 blocked = lambda pg: "just a moment" in pg.title().lower()
 t = lambda el, s: (el.query_selector(s).inner_text().strip() if el.query_selector(s) else "")
@@ -45,6 +48,10 @@ with sync_playwright() as p:
                 r["description"] = pg.inner_text('[data-automation="jobAdDetails"]').strip()
             except Exception: r["description"] = ""
             time.sleep(a.delay)
-        df = pd.DataFrame(rows); df["scraped_at"] = dt.datetime.now().isoformat(timespec="seconds")
+        if not rows: print("[kosong]", kw, "(tanpa hasil atau terhenti anti-bot; berkas tidak dibuat)", flush=True); continue
+        df = pd.DataFrame(rows)
+        if "description" not in df or (df["description"].fillna("").str.len() > 300).sum() == 0:
+            print("[kosong]", kw, "(deskripsi tidak terambil; berkas tidak dibuat)", flush=True); continue
+        df["scraped_at"] = dt.datetime.now().isoformat(timespec="seconds")
         df.to_csv(f, index=False, encoding="utf-8"); print(f"[ok] {kw:28s} {len(df):4d} baris, deskripsi terisi {(df.description.str.len()>300).sum()} -> {f.name}", flush=True)
     b.close()

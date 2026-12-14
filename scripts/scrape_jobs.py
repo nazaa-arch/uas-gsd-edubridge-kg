@@ -37,10 +37,11 @@ def main():
     ap.add_argument("--sites", nargs="+", default=["linkedin", "indeed"])
     ap.add_argument("--hours-old", type=int, default=24 * 45)
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--keywords", nargs="+", default=None, help="ganti daftar kata kunci (mis. magang/intern)")
     args = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
-    keywords = KEYWORDS[:1] if args.test else KEYWORDS
+    keywords = KEYWORDS[:1] if args.test else (args.keywords or KEYWORDS)
     n = 10 if args.test else args.results
     today = dt.date.today().isoformat()
 
