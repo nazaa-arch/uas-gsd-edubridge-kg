@@ -1,0 +1,61 @@
+prodi,skill,kategori,permintaan,cakupan,gap
+UNESA,Power BI,BI/Viz,0.234,0.387,0.144
+UNESA,Microsoft Excel,BI/Viz,0.306,0.536,0.142
+UNESA,Pelaporan / Reporting,BI/Viz,0.205,0.329,0.137
+UNESA,Tableau,BI/Viz,0.165,0.195,0.132
+UNESA,LangChain,ML/AI,0.139,0.226,0.108
+ITS,Microsoft Excel,BI/Viz,0.306,0.283,0.219
+ITS,Power BI,BI/Viz,0.234,0.12,0.206
+ITS,Pelaporan / Reporting,BI/Viz,0.205,0.2,0.164
+ITS,Tableau,BI/Viz,0.165,0.069,0.153
+ITS,LangChain,ML/AI,0.139,0.088,0.127
+UNAIR,Microsoft Excel,BI/Viz,0.306,0.431,0.174
+UNAIR,Power BI,BI/Viz,0.234,0.273,0.17
+UNAIR,Pelaporan / Reporting,BI/Viz,0.205,0.334,0.136
+UNAIR,Tableau,BI/Viz,0.165,0.223,0.128
+UNAIR,Data Pipeline,Data Eng,0.15,0.276,0.108
+IPB,Microsoft Excel,BI/Viz,0.306,0.04,0.294
+IPB,Power BI,BI/Viz,0.234,0.014,0.231
+IPB,Business Intelligence,BI/Viz,0.321,0.374,0.201
+IPB,Pelaporan / Reporting,BI/Viz,0.205,0.023,0.2
+IPB,REST API,MLOps/Cloud,0.211,0.114,0.187
+UPN,Power BI,BI/Viz,0.234,0.338,0.155
+UPN,Microsoft Excel,BI/Viz,0.306,0.581,0.128
+UPN,Pelaporan / Reporting,BI/Viz,0.205,0.42,0.119
+UPN,Tableau,BI/Viz,0.165,0.333,0.11
+UPN,LangChain,ML/AI,0.139,0.247,0.105
+ITERA,Microsoft Excel,BI/Viz,0.306,0.26,0.226
+ITERA,Power BI,BI/Viz,0.234,0.22,0.183
+ITERA,Pelaporan / Reporting,BI/Viz,0.205,0.149,0.174
+ITERA,Tableau,BI/Viz,0.165,0.099,0.148
+ITERA,Data Pipeline,Data Eng,0.15,0.279,0.108
+UNS,Microsoft Excel,BI/Viz,0.306,0.296,0.215
+UNS,Power BI,BI/Viz,0.234,0.085,0.214
+UNS,Pelaporan / Reporting,BI/Viz,0.205,0.142,0.176
+UNS,Tableau,BI/Viz,0.165,0.125,0.144
+UNS,LangChain,ML/AI,0.139,0.042,0.133
+UT,Microsoft Excel,BI/Viz,0.306,0.268,0.224
+UT,Power BI,BI/Viz,0.234,0.168,0.195
+UT,Pelaporan / Reporting,BI/Viz,0.205,0.217,0.16
+UT,Tableau,BI/Viz,0.165,0.032,0.159
+UT,Data Pipeline,Data Eng,0.15,0.115,0.133
+UIN Salatiga,Microsoft Excel,BI/Viz,0.306,0.39,0.187
+UIN Salatiga,Power BI,BI/Viz,0.234,0.232,0.18
+UIN Salatiga,Pelaporan / Reporting,BI/Viz,0.205,0.228,0.158
+UIN Salatiga,Tableau,BI/Viz,0.165,0.183,0.134
+UIN Salatiga,Data Pipeline,Data Eng,0.15,0.224,0.116
+UB,Microsoft Excel,BI/Viz,0.306,0.473,0.161
+UB,Power BI,BI/Viz,0.234,0.323,0.159
+UB,Pelaporan / Reporting,BI/Viz,0.205,0.241,0.155
+UB,Tableau,BI/Viz,0.165,0.167,0.137
+UB,Data Pipeline,Data Eng,0.15,0.234,0.115
+Telkom Surabaya,Microsoft Excel,BI/Viz,0.306,0.299,0.215
+Telkom Surabaya,Power BI,BI/Viz,0.234,0.198,0.188
+Telkom Surabaya,Pelaporan / Reporting,BI/Viz,0.205,0.083,0.188
+Telkom Surabaya,REST API,MLOps/Cloud,0.211,0.266,0.155
+Telkom Surabaya,Tableau,BI/Viz,0.165,0.064,0.154
+Telkom Bandung,Microsoft Excel,BI/Viz,0.306,0.372,0.192
+Telkom Bandung,Power BI,BI/Viz,0.234,0.226,0.181
+Telkom Bandung,Pelaporan / Reporting,BI/Viz,0.205,0.19,0.166
+Telkom Bandung,REST API,MLOps/Cloud,0.211,0.278,0.152
+Telkom Bandung,Tableau,BI/Viz,0.165,0.106,0.147

@@ -1,0 +1,6 @@
+model,skor_rata_Ya,skor_rata_Tidak,auc_Ya_vs_Tidak
+HGT,0.748,0.789,0.530 ± 0.041
+R-GCN,0.764,0.708,0.642 ± 0.084
+GraphSAGE,0.756,0.606,0.691 ± 0.038
+MLP,0.738,0.502,0.729 ± 0.038
+XGBoost,0.754,0.386,0.786 ± 0.018

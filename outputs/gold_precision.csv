@@ -1,0 +1,11 @@
+,,n_dinilai,ya,presisi
+150 sampel awal,nama,99.0,97.0,0.98
+150 sampel awal,silabus,47.0,26.0,0.553
+graf final (aktif),nama,99.0,97.0,0.98
+graf final (aktif),silabus,31.0,25.0,0.806
+kategori (aktif),BI/Viz,16.0,14.0,0.875
+kategori (aktif),Data Eng,16.0,16.0,1.0
+kategori (aktif),ML/AI,22.0,21.0,0.955
+kategori (aktif),MLOps/Cloud,4.0,4.0,1.0
+kategori (aktif),Programming,18.0,16.0,0.889
+kategori (aktif),Stats/Math,54.0,51.0,0.944

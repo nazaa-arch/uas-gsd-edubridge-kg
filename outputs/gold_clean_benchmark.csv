@@ -1,0 +1,6 @@
+model,PR-AUC semua label,PR-AUC tanpa label ditolak,selisih
+HGT,0.884,0.884,0.0
+R-GCN,0.908,0.909,0.001
+GraphSAGE,0.922,0.923,0.001
+MLP,0.939,0.94,0.001
+XGBoost,0.967,0.968,0.001

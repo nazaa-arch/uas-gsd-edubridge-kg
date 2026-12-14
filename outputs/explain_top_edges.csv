@@ -1,0 +1,25 @@
+target,penurunan_logit,relasi,dari,ke
+Deep Learning dan Neural Networks (U09) -> Machine Learning,1.676,teaches_skill,MK:Deep Learning dan Neural Networks (U09),Skill:Deep Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.081,teaches_skill,MK:Komputasi Sains Data (U02),Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.012,teaches_skill,MK:Machine Learning (U07),Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.009,requires_skill,"Job:Junior Developer / Analyst, ",Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.009,requires_skill,Job:Data Scientist,Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.008,requires_skill,Job:Business Intelligence (Junio,Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.008,requires_skill,Job:Associate Data Scientist,Skill:Machine Learning
+Deep Learning dan Neural Networks (U09) -> Machine Learning,0.008,requires_skill,Job:Data Scientist | Senior Anal,Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,2.022,teaches_skill,MK:Deep Learning (U10),Skill:Deep Learning
+Deep Learning (U10) -> Machine Learning,0.056,teaches_skill,MK:Komputasi Sains Data (U02),Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.015,teaches_skill,MK:Machine Learning (U07),Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.007,requires_skill,"Job:Junior Developer / Analyst, ",Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.007,co_occurs_with,Skill:Regresi,Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.007,requires_skill,Job:Data Scientist,Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.007,requires_skill,Job:Data Scientist,Skill:Machine Learning
+Deep Learning (U10) -> Machine Learning,0.007,requires_skill,Job:Associate Data Scientist,Skill:Machine Learning
+Pembelajaran Mesin (U06) -> MLOps,4.29,teaches_skill,MK:Pembelajaran Mesin (U06),Skill:Machine Learning
+Pembelajaran Mesin (U06) -> MLOps,0.519,memiliki_mk,Prodi:ITERA,MK:Pembelajaran Mesin (U06)
+Pembelajaran Mesin (U06) -> MLOps,0.069,requires_skill,Job:Data Scientist (Credit Scori,Skill:MLOps
+Pembelajaran Mesin (U06) -> MLOps,0.037,requires_skill,Job:Data Scientist (Model Monito,Skill:MLOps
+Pembelajaran Mesin (U06) -> MLOps,0.037,requires_skill,Job:Data Science,Skill:MLOps
+Pembelajaran Mesin (U06) -> MLOps,0.037,requires_skill,Job:Data Scientist,Skill:MLOps
+Pembelajaran Mesin (U06) -> MLOps,0.029,co_occurs_with,Skill:Evaluasi Model,Skill:MLOps
+Pembelajaran Mesin (U06) -> MLOps,0.028,co_occurs_with,Skill:Optimasi,Skill:MLOps
